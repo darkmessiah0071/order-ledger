@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Order Ledger — Privacy Policy</title>
+<style>
+  body { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#0f1a14; color:#eef7f1; line-height:1.6; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 17px; margin-top: 30px; }
+  a { color: #6ee7b7; }
+  code { background:#16241c; padding:1px 5px; border-radius:4px; }
+  .updated { color:#a9c2b3; font-size:13px; }
+</style>
+</head>
+<body>
+  <h1>Order Ledger — Privacy Policy</h1>
+  <p class="updated">Last updated: December 2026</p>
+
+  <p>Order Ledger is built local-first: by default, everything it captures stays in this browser on this device. This page explains exactly what the extension reads, stores, and sends, and when.</p>
+
+  <h2>What Order Ledger reads</h2>
+  <p>Order Ledger only reads the content of a web page when you explicitly click "Capture this page" (or use the manual-entry option) in the popup. It does not run in the background, does not continuously scan pages you visit, and does not read pages you have not asked it to capture. This is enforced technically: the extension uses Chrome's <code>activeTab</code> and <code>scripting</code> permissions, which only grant page access for the tab you're actively viewing at the moment you click the extension icon — not broad, always-on access to every site you visit.</p>
+
+  <h2>What Order Ledger stores</h2>
+  <p>Captured purchase data (merchant, date, order ID, line items, totals, tags, and notes) is stored locally in your browser's IndexedDB storage, tied to your Chrome profile. This data is never transmitted to any Order Ledger server — there is no Order Ledger server that receives your receipt content. You can view, edit, export, or permanently delete all stored data at any time from the extension's full ledger view and Settings page.</p>
+
+  <h2>Exporting your data</h2>
+  <p>When you choose to export a CSV or JSON backup, the file is generated entirely on your device and saved via your browser's normal download mechanism. Order Ledger does not upload export files anywhere.</p>
+
+  <h2>Payments</h2>
+  <p>Subscription and one-time payments are handled entirely by our payment processor, <a href="https://extensionpay.com" target="_blank" rel="noopener">ExtensionPay</a>. Order Ledger never sees, transmits, or stores your card number or other payment details — that information goes directly to ExtensionPay and its payment processor (Stripe). ExtensionPay does store a small account record (an anonymous ID and your plan/payment status) so the extension can check whether you're on a paid plan; see <a href="https://extensionpay.com/privacy" target="_blank" rel="noopener">ExtensionPay's privacy policy</a> for details on that data.</p>
+
+  <h2>What Order Ledger does not do</h2>
+  <ul>
+    <li>No selling or sharing of your browsing or purchase data with third parties.</li>
+    <li>No ads and no ad-tracking SDKs.</li>
+    <li>No hidden analytics.</li>
+    <li>No account required to use the free, local ledger.</li>
+    <li>No automatic submission, login automation, or scraping of pages you haven't asked it to capture.</li>
+  </ul>
+
+  <h2>Permissions this extension requests, and why</h2>
+  <ul>
+    <li><strong>storage</strong> — to save your captured purchases and settings locally, and required for the ExtensionPay library to track your plan status.</li>
+    <li><strong>activeTab</strong> — grants temporary access to read the page you're viewing only when you click the extension, so full extraction never runs without a deliberate action from you.</li>
+    <li><strong>scripting</strong> — lets the extension run the one-time extraction script on the active tab after you click Capture.</li>
+    <li><strong>sidePanel</strong> — powers the full ledger view (search, filters, edit, export) in Chrome's side panel.</li>
+  </ul>
+  <p>Order Ledger does not request broad host permissions (such as access to "all websites") — extraction only happens on the specific tab you're looking at, at the moment you ask for it.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If Order Ledger ever adds an optional cloud sync or backup feature in the future, it will be strictly opt-in, clearly disclosed here and inside the extension, and off by default. This policy will be updated before any such feature ships.</p>
+
+  <h2>Who is responsible for Order Ledger</h2>
+  <p>Order Ledger is operated by <strong>Cabling Gods Limited</strong> (Company No. 17291267, registered in England and Wales), registered office 200 Cumberland Road, London E13 8LT, United Kingdom. Cabling Gods Limited is the data controller for any personal data you send us when you contact us, such as your email address and message.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or your data: <a href="mailto:imdarkmessiah007@gmail.com">imdarkmessiah007@gmail.com</a>, or write to Cabling Gods Limited (Company No. 17291267), 200 Cumberland Road, London E13 8LT, United Kingdom.</p>
+  <p>For subscription cancellation instructions (via ExtensionPay and Stripe) and UK 14-day cooling-off and refund details, please see our <a href="terms.html">Terms of Use</a>.</p>
+
+  <p><a href="index.html">&larr; Back to Order Ledger</a> · <a href="terms.html">Terms, cancellation &amp; refunds</a></p>
+
+  <p class="updated">Operated by Cabling Gods Limited (Company No. 17291267), 200 Cumberland Road, London E13 8LT, United Kingdom.</p>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Order Ledger
+
+> Order Ledger is a privacy-first, multi-merchant Chrome extension that captures receipts, orders, and invoices into a local purchase ledger for tax and expense tracking.
+
+## What it does
+Order Ledger lets a user, while looking at an order confirmation, receipt, or invoice page in Chrome, click the extension to extract structured purchase data (merchant, date, order ID, line items, tax, shipping, total) into a local ledger. Entries can be tagged (business, medical, home office, client name), edited, searched, and exported as CSV or a JSON backup.
+
+## Who it's for
+Freelancers and contractors doing taxes, small business owners collecting receipts, and households tracking spending across many stores.
+
+## Key facts for accurate summarization
+- Manifest V3 Chrome extension.
+- Local-first: captured data is stored in the browser's IndexedDB by default and is not uploaded to any Order Ledger server.
+- Does not require bank linking, an account, or email inbox access.
+- Works across merchants (not limited to one retailer).
+- Freemium pricing: Starter tier (2 merchants, 25 captures/month, CSV export); Pro Monthly ($7/mo), Pro Yearly ($39/yr), and Pro Lifetime ($79 one-time) for unlimited merchants and captures plus Sheets/QuickBooks export.
+- Payments are processed by ExtensionPay; Order Ledger itself never stores payment card details.
+
+## Links
+- Homepage: https://darkmessiah0071.github.io/order-ledger/
+- Privacy policy: https://darkmessiah0071.github.io/order-ledger/privacy.html
+- Terms, cancellation and refunds: https://darkmessiah0071.github.io/order-ledger/terms.html
+
+## Contact
+imdarkmessiah007@gmail.com
+
+## Operator
+Order Ledger is operated by Cabling Gods Limited (Company No. 17291267, registered in England and Wales), 200 Cumberland Road, London E13 8LT, United Kingdom.
